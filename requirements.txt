@@ -14,7 +14,7 @@ voyageai==0.5.0             # Voyage AI API client (voyage-code-3)
 pymilvus==2.6.18             # Milvus Python client
 
 # ── Code Chunking ─────────────────────────────────────────────────────────────
-tree-sitter==0.26.1         # Pinned — API changed in 0.22+
+tree-sitter==0.27.0         # Pinned — API changed in 0.22+
 tree-sitter-python==0.25.0  # Python grammar for tree-sitter
 # tree-sitter-java          # Uncomment when adding Java support
 # tree-sitter-scala         # Uncomment when adding Scala support
@@ -23,9 +23,9 @@ tree-sitter-python==0.25.0  # Python grammar for tree-sitter
 gitpython==3.2.1           # git diff, pull, commit tracking
 
 # ── Web Server ────────────────────────────────────────────────────────────────
-fastapi==0.162.4            # REST API for web UI
+fastapi==0.165.0            # REST API for web UI
 uvicorn==0.54.0             # ASGI server for FastAPI
-pydantic==2.14.3            # Request/response models (FastAPI dependency)
+pydantic==2.14.4            # Request/response models (FastAPI dependency)
 
 # ── CLI ───────────────────────────────────────────────────────────────────────
 click==8.5.1                # CLI framework
@@ -33,7 +33,7 @@ rich==14.3.4                # Terminal output + progress bars
 
 # ── Utilities ─────────────────────────────────────────────────────────────────
 python-dotenv==1.2.4        # .env file loading
-numpy==2.5.4                # Transitive dependency (required by voyageai and pymilvus)
+numpy==2.5.5                # Transitive dependency (required by voyageai and pymilvus)
 
 # ── Testing ───────────────────────────────────────────────────────────────────
 pytest==9.2.0               # Test runner
