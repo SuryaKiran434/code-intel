@@ -11,7 +11,7 @@ voyageai==0.5.0             # Voyage AI API client (voyage-code-3)
 # torch                     # Uncomment when switching to nomic_local
 
 # ── Vector Database ───────────────────────────────────────────────────────────
-pymilvus==2.6.18             # Milvus Python client
+pymilvus==2.6.19             # Milvus Python client
 
 # ── Code Chunking ─────────────────────────────────────────────────────────────
 tree-sitter==0.27.0         # Pinned — API changed in 0.22+
@@ -23,8 +23,8 @@ tree-sitter-python==0.25.0  # Python grammar for tree-sitter
 gitpython==3.2.1           # git diff, pull, commit tracking
 
 # ── Web Server ────────────────────────────────────────────────────────────────
-fastapi==0.166.0            # REST API for web UI
-uvicorn==0.56.0             # ASGI server for FastAPI
+fastapi==0.168.1            # REST API for web UI
+uvicorn==0.58.0             # ASGI server for FastAPI
 pydantic==2.14.4            # Request/response models (FastAPI dependency)
 
 # ── CLI ───────────────────────────────────────────────────────────────────────
